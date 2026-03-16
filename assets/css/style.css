@@ -6,3 +6,7 @@ p {
     color: white;
     background-color: rgb(108, 194, 74);
 }
+
+h1:hover {
+    color: green;
+}
